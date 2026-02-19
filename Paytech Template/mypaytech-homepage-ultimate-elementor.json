@@ -1,0 +1,574 @@
+{
+  "version": "0.4",
+  "title": "MYPAYTECH - Homepage Ultimate (Combined & Enhanced)",
+  "type": "page",
+  "content": [
+
+    {
+      "id": "hero-section",
+      "elType": "section",
+      "settings": {
+        "background_color": "#f8f7f5",
+        "padding": { "unit": "px", "top": "100", "right": "80", "bottom": "120", "left": "80", "isLinked": false },
+        "padding_tablet": { "unit": "px", "top": "64", "right": "40", "bottom": "80", "left": "40", "isLinked": false },
+        "padding_mobile": { "unit": "px", "top": "48", "right": "20", "bottom": "60", "left": "20", "isLinked": false },
+        "layout": "full_width",
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "hero-col-left",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "column_width_tablet": "100",
+            "column_width_mobile": "100",
+            "vertical_align": "middle"
+          },
+          "elements": [
+            {
+              "id": "hero-badge",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div style=\"display:inline-flex;align-items:center;gap:8px;padding:6px 16px;background:rgba(245,130,36,0.12);border-radius:9999px;margin-bottom:28px;\"><svg width=\"16\" height=\"16\" fill=\"#f58224\" viewBox=\"0 0 24 24\"><path d=\"M7 2v11h3v9l7-12h-4l4-8z\"/></svg><span style=\"font-family:Inter,sans-serif;font-size:12px;font-weight:800;color:#f58224;letter-spacing:0.08em;text-transform:uppercase;\">Save up to 30% on Tax</span></div>"
+              }
+            },
+            {
+              "id": "hero-heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "The Latest Tech, <span style=\"color:#f58224;\">For Less.</span> Powered by Your Salary.",
+                "title_html_tag": "h1",
+                "align": "left",
+                "align_tablet": "center",
+                "align_mobile": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": { "unit": "px", "size": 62 },
+                "typography_font_size_tablet": { "unit": "px", "size": 46 },
+                "typography_font_size_mobile": { "unit": "px", "size": 36 },
+                "typography_font_weight": "900",
+                "typography_line_height": { "unit": "em", "size": 1.08 },
+                "title_color": "#1a2a3a",
+                "margin": { "unit": "px", "top": "0", "right": "0", "bottom": "20", "left": "0", "isLinked": false }
+              }
+            },
+            {
+              "id": "hero-subtext",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"font-family:Inter,sans-serif;font-size:18px;color:#64748b;line-height:1.75;max-width:500px;\">The smarter way to own top-tier technology through salary sacrifice. No credit checks, no upfront costs, and zero administration for employers.</p>",
+                "align_tablet": "center",
+                "align_mobile": "center",
+                "margin": { "unit": "px", "top": "0", "right": "0", "bottom": "36", "left": "0", "isLinked": false }
+              }
+            },
+            {
+              "id": "hero-buttons",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div style=\"display:flex;flex-wrap:wrap;gap:16px;margin-bottom:32px;\"><a href=\"#\" style=\"display:inline-flex;align-items:center;gap:10px;padding:18px 36px;background:#f58224;color:#fff;border-radius:14px;font-family:Inter,sans-serif;font-size:17px;font-weight:800;text-decoration:none;box-shadow:0 12px 32px rgba(245,130,36,0.35);transition:all 0.2s;\" onmouseover=\"this.style.background='#d97706';this.style.transform='translateY(-2px)'\" onmouseout=\"this.style.background='#f58224';this.style.transform='none'\">Shop Devices Now</a><a href=\"#\" style=\"display:inline-flex;align-items:center;gap:10px;padding:18px 36px;background:#1a2a3a;color:#fff;border-radius:14px;font-family:Inter,sans-serif;font-size:17px;font-weight:800;text-decoration:none;transition:all 0.2s;\" onmouseover=\"this.style.background='#243447';this.style.transform='translateY(-2px)'\" onmouseout=\"this.style.background='#1a2a3a';this.style.transform='none'\">For Companies →</a></div><div style=\"display:flex;flex-wrap:wrap;gap:24px;\"><span style=\"display:flex;align-items:center;gap:6px;font-family:Inter,sans-serif;font-size:13px;font-weight:600;color:#64748b;\"><svg width=\"18\" height=\"18\" fill=\"#22c55e\" viewBox=\"0 0 24 24\"><path d=\"M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z\"/></svg>No upfront costs</span><span style=\"display:flex;align-items:center;gap:6px;font-family:Inter,sans-serif;font-size:13px;font-weight:600;color:#64748b;\"><svg width=\"18\" height=\"18\" fill=\"#22c55e\" viewBox=\"0 0 24 24\"><path d=\"M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z\"/></svg>Tax advantage</span><span style=\"display:flex;align-items:center;gap:6px;font-family:Inter,sans-serif;font-size:13px;font-weight:600;color:#64748b;\"><svg width=\"18\" height=\"18\" fill=\"#22c55e\" viewBox=\"0 0 24 24\"><path d=\"M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z\"/></svg>No credit check</span></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "hero-col-right",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "column_width_tablet": "100",
+            "column_width_mobile": "100",
+            "vertical_align": "middle"
+          },
+          "elements": [
+            {
+              "id": "hero-image",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div style=\"position:relative;\"><div style=\"border-radius:24px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,0.18);\"><img src=\"https://lh3.googleusercontent.com/aida-public/AB6AXuBo0NTcfWSYV5cKcvCSWcKsnThhrLvufnBKdYE19LAgPuACun142HUO7lwQhGVhLTd5WJFurTBs1la5DN_xGdlKhlRnIu2CROhwyuffmoalSwz-_Gay_eh3fYadbLBfhVwYUXTcSZpRH9ZzW1TdnhUX0RnNWmF0fJXp-9rV6ocHsL24g94zIplYc5WVzytm5vQyI3zNkhhvYi9BDGrI3aA33xYpuQSptrXM191Xfc_bhdJrWrMdcuKg9udtmYw7x2V3pUtwBEO2yjw\" alt=\"Modern Tech Workspace\" style=\"width:100%;display:block;aspect-ratio:4/3;object-fit:cover;\" /></div><div style=\"position:absolute;bottom:-20px;left:-20px;background:#fff;padding:20px 24px;border-radius:18px;box-shadow:0 12px 40px rgba(0,0,0,0.13);display:flex;align-items:center;gap:14px;\"><div style=\"width:44px;height:44px;border-radius:9999px;background:#dcfce7;display:flex;align-items:center;justify-content:center;flex-shrink:0;\"><svg width=\"22\" height=\"22\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.5\" viewBox=\"0 0 24 24\"><polyline points=\"23 6 13.5 15.5 8.5 10.5 1 18\"/><polyline points=\"17 6 23 6 23 12\"/></svg></div><div><p style=\"font-family:Inter,sans-serif;font-size:10px;font-weight:800;color:#9d6f48;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 2px;\">Avg. Monthly Savings</p><p style=\"font-family:Inter,sans-serif;font-size:22px;font-weight:900;color:#1a2a3a;margin:0;\">€42.50 / month</p></div></div></div>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "trust-bar-section",
+      "elType": "section",
+      "settings": {
+        "background_color": "#f1f5f9",
+        "border_top": { "width": "1", "color": "#e2e8f0" },
+        "border_bottom": { "width": "1", "color": "#e2e8f0" },
+        "padding": { "unit": "px", "top": "48", "right": "80", "bottom": "48", "left": "80", "isLinked": false },
+        "padding_tablet": { "unit": "px", "top": "36", "right": "40", "bottom": "36", "left": "40", "isLinked": false },
+        "padding_mobile": { "unit": "px", "top": "28", "right": "20", "bottom": "28", "left": "20", "isLinked": false },
+        "layout": "full_width"
+      },
+      "elements": [
+        {
+          "id": "trust-col",
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "id": "trust-label",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"text-align:center;font-family:Inter,sans-serif;font-size:11px;font-weight:700;color:#94a3b8;letter-spacing:0.15em;text-transform:uppercase;margin-bottom:28px;\">Trusted by leading tech partners</p>"
+              }
+            },
+            {
+              "id": "trust-logos",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div style=\"display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:48px;opacity:0.45;filter:grayscale(100%);transition:all 0.5s;\" onmouseover=\"this.style.opacity='1';this.style.filter='grayscale(0%)'\" onmouseout=\"this.style.opacity='0.45';this.style.filter='grayscale(100%)'\"><img src=\"https://lh3.googleusercontent.com/aida-public/AB6AXuDYb3rpmlG3--wY-Wxp8klTgbAa6idDkptUNs9x4izdMfekco6Rzs069Z9qbhEMBQBOFn8xSZaaoThuTQfN4twi1xdYPzeGNtLaJscQQA6c0WyGlH0xb0xxQHMjI8K2WA709h_TBUbqfOd2zAVVwi2gUUEk23rMZ6otPXdqusanaXKvQAYb6Lu7Tf5wQSQOPoGrCQIyklx4nHgFY82adrmluG5go83h8w3sbhxi1yvE730KGxOWahqbcF1Cg8yS4f9yoQbRBOlejBU\" alt=\"Apple\" style=\"height:32px;object-fit:contain;\" /><img src=\"https://lh3.googleusercontent.com/aida-public/AB6AXuDdXC3AXIsGqVIgOIR56Jgo5Qf80hgZL35mkzqMXb_6fB8NnQ2Z4iKvnBvGvh07qsrV2Bp0UHj3T8NVyvP9kL-drKU07R6czcgQkmHWXTyL9EKgpXBuGbmdJImghjU5VKq9vA2XJJgN6rvZIuYDLlLv0KjEC8VkcRof5H1_f1ABldCczD4KD8u8rcXsEnOokCecVY0K0q2BM2QiDG7jov-cL19859BU0SNxs_BtnDebTlWuEIOeK9Zf6UI-3nz8HZMMxSWZXy81hM4\" alt=\"Samsung\" style=\"height:24px;object-fit:contain;\" /><img src=\"https://lh3.googleusercontent.com/aida-public/AB6AXuAbItXnufmuskLwKDmSosxu4xwKWr_tixQo4d3tvIciEMA_SVeBHz63vv2Ye_QPfw8kB2k8eMsCF-0pNx3VGSLwJpR2DwXSbDmWceZmkC37cQIq9smVoifN3TvhlxqjVuvW3DYy3TZ4FmUVDkY54aCUcKpi4WqdlLyCTBqNqtTMnnxnlyeo_GT-50NaPbaeO4-MbwomCkqZJ8UtqGWoFQqnwZOfumzJA-rK5_VPpKHiB_LjpMkwJ0xhm2VAIo-FwWHLw7c0uQQQBWc\" alt=\"Google\" style=\"height:32px;object-fit:contain;\" /><img src=\"https://lh3.googleusercontent.com/aida-public/AB6AXuDUYmh26LNZ_9J-kkxNA_2ms0f6WGYTsgwSDMzT3MBAnVcrVOUo5EybOjH1kYGr-f8SVWaIuThiO83QmB04Bkx_gMaynStn8ldYLgKc5viy2tiWMl_yZzhsJQKyhdmjuDv0YqIoMzddWXXKmKhoe0ByR9TS5Ty_cCHAG8BQTXaPy8cyN-n7hzTOsXWg2HLlZ0g60EGk7U_XZAbYnEGFan_VaDQPAgYaWs7vqo5H-Nj3I9bo2OeswJY5CdLnHWmTH7YNMGDI_EuF_eo\" alt=\"Microsoft\" style=\"height:32px;object-fit:contain;\" /><img src=\"https://lh3.googleusercontent.com/aida-public/AB6AXuCFTdgoE0qcw95PAsWZRXj-jZ7GAzGFr4oXt5lE9BL3Zc2iNuffCI-MQZU-Mc4Rq6GgzerFofG8gKqJO0qa8BJMZ0prscN8WxrmrbPR_abLciNT2rNx4vAN-BWtXr_U_hgwyk2f4OMonPJGgA7YNsDVSHQ1i1RhdylsLgyG4r1m4DNggsC14L2gbXXDL8-K_MrlG4lau5BdaD5vUy0tOrvA6DARwH9T8yZj0--UH1HYxuurNNCFmdF_ekbBNVhGMAyQpqpxcJoDQnU\" alt=\"Dell\" style=\"height:32px;object-fit:contain;\" /></div>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "dual-value-heading-section",
+      "elType": "section",
+      "settings": {
+        "background_color": "#ffffff",
+        "padding": { "unit": "px", "top": "96", "right": "80", "bottom": "0", "left": "80", "isLinked": false },
+        "padding_tablet": { "unit": "px", "top": "64", "right": "40", "bottom": "0", "left": "40", "isLinked": false },
+        "padding_mobile": { "unit": "px", "top": "48", "right": "20", "bottom": "0", "left": "20", "isLinked": false },
+        "layout": "full_width"
+      },
+      "elements": [
+        {
+          "id": "dvh-col",
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "id": "dvh-title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "A Win-Win for Everyone",
+                "align": "center",
+                "title_color": "#1a2a3a",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": { "unit": "px", "size": 42 },
+                "typography_font_size_tablet": { "unit": "px", "size": 34 },
+                "typography_font_size_mobile": { "unit": "px", "size": 28 },
+                "typography_font_weight": "900",
+                "margin": { "unit": "px", "top": "0", "right": "0", "bottom": "12", "left": "0", "isLinked": false }
+              }
+            },
+            {
+              "id": "dvh-sub",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"text-align:center;font-family:Inter,sans-serif;font-size:17px;color:#64748b;\">Whether you're an employee or an employer, MYPAYTECH delivers real, measurable value.</p>",
+                "margin": { "unit": "px", "top": "0", "right": "0", "bottom": "56", "left": "0", "isLinked": false }
+              }
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "dual-value-cards-section",
+      "elType": "section",
+      "settings": {
+        "background_color": "#ffffff",
+        "padding": { "unit": "px", "top": "0", "right": "80", "bottom": "96", "left": "80", "isLinked": false },
+        "padding_tablet": { "unit": "px", "top": "0", "right": "40", "bottom": "64", "left": "40", "isLinked": false },
+        "padding_mobile": { "unit": "px", "top": "0", "right": "20", "bottom": "48", "left": "20", "isLinked": false },
+        "layout": "full_width",
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "emp-col",
+          "elType": "column",
+          "settings": { "_column_size": 50, "column_width_tablet": "100", "column_width_mobile": "100" },
+          "elements": [
+            {
+              "id": "emp-card",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div style=\"padding:40px;background:#f8f7f5;border-radius:28px;border:1.5px solid #e2e8f0;transition:all 0.3s;height:100%;\" onmouseover=\"this.style.borderColor='#f58224';this.style.boxShadow='0 20px 60px rgba(0,0,0,0.1)'\" onmouseout=\"this.style.borderColor='#e2e8f0';this.style.boxShadow='none'\"><div style=\"width:64px;height:64px;background:rgba(245,130,36,0.12);border-radius:18px;display:flex;align-items:center;justify-content:center;margin-bottom:24px;transition:transform 0.3s;\" onmouseover=\"this.style.transform='scale(1.1)'\" onmouseout=\"this.style.transform='none'\"><svg width=\"32\" height=\"32\" fill=\"#f58224\" viewBox=\"0 0 24 24\"><path d=\"M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z\"/></svg></div><h3 style=\"font-family:Inter,sans-serif;font-size:28px;font-weight:900;color:#1a2a3a;margin:0 0 16px;\">For Employees</h3><p style=\"font-family:Inter,sans-serif;font-size:16px;color:#64748b;line-height:1.7;margin:0 0 28px;\">Upgrade your tech lifestyle without the financial strain. Pay directly from your gross salary and save up to 30% compared to retail prices.</p><div style=\"display:flex;flex-direction:column;gap:14px;margin-bottom:36px;\"><div style=\"display:flex;align-items:center;gap:10px;font-family:Inter,sans-serif;font-size:15px;font-weight:600;color:#1a2a3a;\"><svg width=\"20\" height=\"20\" fill=\"#f58224\" viewBox=\"0 0 24 24\"><path d=\"M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z\"/></svg>No credit checks required</div><div style=\"display:flex;align-items:center;gap:10px;font-family:Inter,sans-serif;font-size:15px;font-weight:600;color:#1a2a3a;\"><svg width=\"20\" height=\"20\" fill=\"#f58224\" viewBox=\"0 0 24 24\"><path d=\"M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z\"/></svg>Includes 2-year warranty &amp; insurance</div><div style=\"display:flex;align-items:center;gap:10px;font-family:Inter,sans-serif;font-size:15px;font-weight:600;color:#1a2a3a;\"><svg width=\"20\" height=\"20\" fill=\"#f58224\" viewBox=\"0 0 24 24\"><path d=\"M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z\"/></svg>Ownership option at end of term</div></div><a href=\"#\" style=\"display:block;width:100%;padding:16px;border-radius:14px;border:2px solid #f58224;color:#f58224;font-family:Inter,sans-serif;font-size:16px;font-weight:800;text-decoration:none;text-align:center;transition:all 0.2s;\" onmouseover=\"this.style.background='#f58224';this.style.color='#fff'\" onmouseout=\"this.style.background='transparent';this.style.color='#f58224'\">Calculate My Savings</a></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "employer-col",
+          "elType": "column",
+          "settings": { "_column_size": 50, "column_width_tablet": "100", "column_width_mobile": "100" },
+          "elements": [
+            {
+              "id": "employer-card",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div style=\"padding:40px;background:#1a2a3a;border-radius:28px;border:1.5px solid #1a2a3a;transition:all 0.3s;height:100%;\" onmouseover=\"this.style.borderColor='#f58224';this.style.boxShadow='0 20px 60px rgba(0,0,0,0.25)'\" onmouseout=\"this.style.borderColor='#1a2a3a';this.style.boxShadow='none'\"><div style=\"width:64px;height:64px;background:rgba(255,255,255,0.1);border-radius:18px;display:flex;align-items:center;justify-content:center;margin-bottom:24px;\"><svg width=\"32\" height=\"32\" fill=\"#f58224\" viewBox=\"0 0 24 24\"><path d=\"M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z\"/></svg></div><h3 style=\"font-family:Inter,sans-serif;font-size:28px;font-weight:900;color:#fff;margin:0 0 16px;\">For Employers</h3><p style=\"font-family:Inter,sans-serif;font-size:16px;color:#94a3b8;line-height:1.7;margin:0 0 28px;\">A zero-cost benefit that makes you a top-tier employer. Boost productivity and retention with the latest tech for your entire workforce.</p><div style=\"display:flex;flex-direction:column;gap:14px;margin-bottom:36px;\"><div style=\"display:flex;align-items:center;gap:10px;font-family:Inter,sans-serif;font-size:15px;font-weight:600;color:#e2e8f0;\"><svg width=\"20\" height=\"20\" fill=\"#f58224\" viewBox=\"0 0 24 24\"><path d=\"M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z\"/></svg>Zero administrative overhead</div><div style=\"display:flex;align-items:center;gap:10px;font-family:Inter,sans-serif;font-size:15px;font-weight:600;color:#e2e8f0;\"><svg width=\"20\" height=\"20\" fill=\"#f58224\" viewBox=\"0 0 24 24\"><path d=\"M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z\"/></svg>Tax and NI savings for the company</div><div style=\"display:flex;align-items:center;gap:10px;font-family:Inter,sans-serif;font-size:15px;font-weight:600;color:#e2e8f0;\"><svg width=\"20\" height=\"20\" fill=\"#f58224\" viewBox=\"0 0 24 24\"><path d=\"M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z\"/></svg>Automated payroll integration</div></div><a href=\"#\" style=\"display:block;width:100%;padding:16px;border-radius:14px;background:#f58224;color:#fff;font-family:Inter,sans-serif;font-size:16px;font-weight:800;text-decoration:none;text-align:center;box-shadow:0 8px 24px rgba(245,130,36,0.3);transition:all 0.2s;\" onmouseover=\"this.style.background='#d97706'\" onmouseout=\"this.style.background='#f58224'\">Learn More for Business</a></div>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "how-it-works-heading-section",
+      "elType": "section",
+      "settings": {
+        "background_color": "#f1f5f9",
+        "padding": { "unit": "px", "top": "96", "right": "80", "bottom": "0", "left": "80", "isLinked": false },
+        "padding_tablet": { "unit": "px", "top": "64", "right": "40", "bottom": "0", "left": "40", "isLinked": false },
+        "padding_mobile": { "unit": "px", "top": "48", "right": "20", "bottom": "0", "left": "20", "isLinked": false },
+        "layout": "full_width"
+      },
+      "elements": [
+        {
+          "id": "hiw-head-col",
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "id": "hiw-title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "How It Works",
+                "align": "center",
+                "title_color": "#1a2a3a",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": { "unit": "px", "size": 42 },
+                "typography_font_size_tablet": { "unit": "px", "size": 34 },
+                "typography_font_size_mobile": { "unit": "px", "size": 28 },
+                "typography_font_weight": "900",
+                "margin": { "unit": "px", "top": "0", "right": "0", "bottom": "12", "left": "0", "isLinked": false }
+              }
+            },
+            {
+              "id": "hiw-sub",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"text-align:center;font-family:Inter,sans-serif;font-size:17px;color:#64748b;\">Simple 4-step process from order to delivery.</p>",
+                "margin": { "unit": "px", "top": "0", "right": "0", "bottom": "64", "left": "0", "isLinked": false }
+              }
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "how-it-works-steps-section",
+      "elType": "section",
+      "settings": {
+        "background_color": "#f1f5f9",
+        "padding": { "unit": "px", "top": "0", "right": "80", "bottom": "96", "left": "80", "isLinked": false },
+        "padding_tablet": { "unit": "px", "top": "0", "right": "40", "bottom": "64", "left": "40", "isLinked": false },
+        "padding_mobile": { "unit": "px", "top": "0", "right": "20", "bottom": "48", "left": "20", "isLinked": false },
+        "layout": "full_width",
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "step1-col",
+          "elType": "column",
+          "settings": { "_column_size": 25, "column_width_tablet": "50", "column_width_mobile": "100" },
+          "elements": [
+            {
+              "id": "step1",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div style=\"text-align:center;padding:12px;\"><div style=\"width:96px;height:96px;border-radius:9999px;background:#fff;box-shadow:0 8px 28px rgba(0,0,0,0.1);border:4px solid #f1f5f9;display:flex;align-items:center;justify-content:center;margin:0 auto 24px;font-family:Inter,sans-serif;font-size:30px;font-weight:900;color:#f58224;transition:all 0.25s;cursor:default;\" onmouseover=\"this.style.background='#f58224';this.style.color='#fff';this.style.boxShadow='0 12px 36px rgba(245,130,36,0.4)'\" onmouseout=\"this.style.background='#fff';this.style.color='#f58224';this.style.boxShadow='0 8px 28px rgba(0,0,0,0.1)'\">1</div><h4 style=\"font-family:Inter,sans-serif;font-size:18px;font-weight:800;color:#1a2a3a;margin:0 0 10px;\">Pick your Tech</h4><p style=\"font-family:Inter,sans-serif;font-size:14px;color:#64748b;line-height:1.65;margin:0;\">Browse thousands of the latest devices in our shop.</p></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "step2-col",
+          "elType": "column",
+          "settings": { "_column_size": 25, "column_width_tablet": "50", "column_width_mobile": "100" },
+          "elements": [
+            {
+              "id": "step2",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div style=\"text-align:center;padding:12px;\"><div style=\"width:96px;height:96px;border-radius:9999px;background:#fff;box-shadow:0 8px 28px rgba(0,0,0,0.1);border:4px solid #f1f5f9;display:flex;align-items:center;justify-content:center;margin:0 auto 24px;font-family:Inter,sans-serif;font-size:30px;font-weight:900;color:#f58224;transition:all 0.25s;cursor:default;\" onmouseover=\"this.style.background='#f58224';this.style.color='#fff';this.style.boxShadow='0 12px 36px rgba(245,130,36,0.4)'\" onmouseout=\"this.style.background='#fff';this.style.color='#f58224';this.style.boxShadow='0 8px 28px rgba(0,0,0,0.1)'\">2</div><h4 style=\"font-family:Inter,sans-serif;font-size:18px;font-weight:800;color:#1a2a3a;margin:0 0 10px;\">Digital Signature</h4><p style=\"font-family:Inter,sans-serif;font-size:14px;color:#64748b;line-height:1.65;margin:0;\">Sign the lease agreement online in minutes.</p></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "step3-col",
+          "elType": "column",
+          "settings": { "_column_size": 25, "column_width_tablet": "50", "column_width_mobile": "100" },
+          "elements": [
+            {
+              "id": "step3",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div style=\"text-align:center;padding:12px;\"><div style=\"width:96px;height:96px;border-radius:9999px;background:#fff;box-shadow:0 8px 28px rgba(0,0,0,0.1);border:4px solid #f1f5f9;display:flex;align-items:center;justify-content:center;margin:0 auto 24px;font-family:Inter,sans-serif;font-size:30px;font-weight:900;color:#f58224;transition:all 0.25s;cursor:default;\" onmouseover=\"this.style.background='#f58224';this.style.color='#fff';this.style.boxShadow='0 12px 36px rgba(245,130,36,0.4)'\" onmouseout=\"this.style.background='#fff';this.style.color='#f58224';this.style.boxShadow='0 8px 28px rgba(0,0,0,0.1)'\">3</div><h4 style=\"font-family:Inter,sans-serif;font-size:18px;font-weight:800;color:#1a2a3a;margin:0 0 10px;\">Fast Shipping</h4><p style=\"font-family:Inter,sans-serif;font-size:14px;color:#64748b;line-height:1.65;margin:0;\">Your order is shipped directly to your home office.</p></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "step4-col",
+          "elType": "column",
+          "settings": { "_column_size": 25, "column_width_tablet": "50", "column_width_mobile": "100" },
+          "elements": [
+            {
+              "id": "step4",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div style=\"text-align:center;padding:12px;\"><div style=\"width:96px;height:96px;border-radius:9999px;background:#fff;box-shadow:0 8px 28px rgba(0,0,0,0.1);border:4px solid #f1f5f9;display:flex;align-items:center;justify-content:center;margin:0 auto 24px;font-family:Inter,sans-serif;font-size:30px;font-weight:900;color:#f58224;transition:all 0.25s;cursor:default;\" onmouseover=\"this.style.background='#f58224';this.style.color='#fff';this.style.boxShadow='0 12px 36px rgba(245,130,36,0.4)'\" onmouseout=\"this.style.background='#fff';this.style.color='#f58224';this.style.boxShadow='0 8px 28px rgba(0,0,0,0.1)'\">4</div><h4 style=\"font-family:Inter,sans-serif;font-size:18px;font-weight:800;color:#1a2a3a;margin:0 0 10px;\">Monthly Saving</h4><p style=\"font-family:Inter,sans-serif;font-size:14px;color:#64748b;line-height:1.65;margin:0;\">Leasing rate is deducted from your gross salary automatically.</p></div>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "products-header-section",
+      "elType": "section",
+      "settings": {
+        "background_color": "#ffffff",
+        "padding": { "unit": "px", "top": "96", "right": "80", "bottom": "0", "left": "80", "isLinked": false },
+        "padding_tablet": { "unit": "px", "top": "64", "right": "40", "bottom": "0", "left": "40", "isLinked": false },
+        "padding_mobile": { "unit": "px", "top": "48", "right": "20", "bottom": "0", "left": "20", "isLinked": false },
+        "layout": "full_width",
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "prod-head-left",
+          "elType": "column",
+          "settings": { "_column_size": 70, "column_width_tablet": "100", "column_width_mobile": "100", "vertical_align": "bottom" },
+          "elements": [
+            {
+              "id": "prod-heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Curated Top Sellers",
+                "align": "left",
+                "align_tablet": "center",
+                "align_mobile": "center",
+                "title_color": "#1a2a3a",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": { "unit": "px", "size": 42 },
+                "typography_font_size_tablet": { "unit": "px", "size": 34 },
+                "typography_font_size_mobile": { "unit": "px", "size": 28 },
+                "typography_font_weight": "900",
+                "margin": { "unit": "px", "top": "0", "right": "0", "bottom": "10", "left": "0", "isLinked": false }
+              }
+            },
+            {
+              "id": "prod-sub",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"font-family:Inter,sans-serif;font-size:16px;color:#64748b;\">The most popular choices from our employees.</p>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "prod-head-right",
+          "elType": "column",
+          "settings": { "_column_size": 30, "column_width_tablet": "100", "column_width_mobile": "100", "vertical_align": "bottom", "align": "right" },
+          "elements": [
+            {
+              "id": "prod-link",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div style=\"text-align:right;\"><a href=\"#\" style=\"font-family:Inter,sans-serif;font-size:15px;font-weight:800;color:#f58224;text-decoration:none;display:inline-flex;align-items:center;gap:4px;transition:gap 0.2s;\" onmouseover=\"this.style.gap='8px'\" onmouseout=\"this.style.gap='4px'\">View Entire Catalog ›</a></div>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "products-grid-section",
+      "elType": "section",
+      "settings": {
+        "background_color": "#ffffff",
+        "padding": { "unit": "px", "top": "40", "right": "80", "bottom": "96", "left": "80", "isLinked": false },
+        "padding_tablet": { "unit": "px", "top": "32", "right": "40", "bottom": "64", "left": "40", "isLinked": false },
+        "padding_mobile": { "unit": "px", "top": "24", "right": "20", "bottom": "48", "left": "20", "isLinked": false },
+        "layout": "full_width",
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "p1-col",
+          "elType": "column",
+          "settings": { "_column_size": 25, "column_width_tablet": "50", "column_width_mobile": "100" },
+          "elements": [
+            {
+              "id": "p1",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div style=\"background:#fff;border-radius:20px;overflow:hidden;border:1px solid #e2e8f0;box-shadow:0 2px 8px rgba(0,0,0,0.04);transition:all 0.3s;\" onmouseover=\"this.style.boxShadow='0 20px 50px rgba(0,0,0,0.12)';this.style.transform='translateY(-4px)'\" onmouseout=\"this.style.boxShadow='0 2px 8px rgba(0,0,0,0.04)';this.style.transform='none'\"><div style=\"position:relative;padding:24px;background:#f8fafc;\"><span style=\"position:absolute;top:16px;left:16px;background:#f58224;color:#fff;font-family:Inter,sans-serif;font-size:10px;font-weight:900;padding:4px 8px;border-radius:6px;text-transform:uppercase;letter-spacing:0.05em;\">Hot Deal</span><img src=\"https://lh3.googleusercontent.com/aida-public/AB6AXuAO17Pcyq4f6OFfRzvWgKAybX728lwZUcrCAkLLLmSbAjnxhBcjTonk9dTIgvgmErjRcn3keIA8wpp7L_2OMEgOwcKmmki5QS-yP0G0VU2b87o--M79ZEoAe910N4k5icEpa7U4aXikE8HmyeOYkn1NmWqerDds3zYIvRHTO9l3DMLMuL9qZ13VxVF__jfYIVTGQS0E8nmpT73Mhgl-wW3Mhwlvaw4OBAwr3FNiCgrAO_LhoTONwyGc8DzciJZKpyzeMsu2BV9I3a4\" alt=\"iPhone 15 Pro\" style=\"width:100%;aspect-ratio:1/1;object-fit:contain;transition:transform 0.5s;\" onmouseover=\"this.style.transform='scale(1.08)'\" onmouseout=\"this.style.transform='none'\" /></div><div style=\"padding:20px;\"><h4 style=\"font-family:Inter,sans-serif;font-size:16px;font-weight:700;color:#1a2a3a;margin:0 0 4px;\">iPhone 15 Pro</h4><p style=\"font-family:Inter,sans-serif;font-size:12px;color:#94a3b8;margin:0 0 16px;\">Natural Titanium, 256GB</p><div style=\"display:flex;align-items:center;justify-content:space-between;\"><div><p style=\"font-family:Inter,sans-serif;font-size:10px;font-weight:700;color:#94a3b8;text-transform:uppercase;margin:0 0 2px;\">Starting from</p><p style=\"font-family:Inter,sans-serif;font-size:22px;font-weight:900;color:#1a2a3a;margin:0;\">€24.90<span style=\"font-size:12px;font-weight:400;color:#94a3b8;\">/mo</span></p></div><button style=\"background:#f1f5f9;border:none;padding:10px;border-radius:10px;cursor:pointer;transition:background 0.2s;\" onmouseover=\"this.style.background='#f58224'\" onmouseout=\"this.style.background='#f1f5f9'\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" fill=\"#1a2a3a\" viewBox=\"0 0 24 24\"><path d=\"M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96C5 15.1 5.9 16 7 16h12v-2H7.42c-.13 0-.25-.11-.25-.25z\"/></svg></button></div></div></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "p2-col",
+          "elType": "column",
+          "settings": { "_column_size": 25, "column_width_tablet": "50", "column_width_mobile": "100" },
+          "elements": [
+            {
+              "id": "p2",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div style=\"background:#fff;border-radius:20px;overflow:hidden;border:1px solid #e2e8f0;box-shadow:0 2px 8px rgba(0,0,0,0.04);transition:all 0.3s;\" onmouseover=\"this.style.boxShadow='0 20px 50px rgba(0,0,0,0.12)';this.style.transform='translateY(-4px)'\" onmouseout=\"this.style.boxShadow='0 2px 8px rgba(0,0,0,0.04)';this.style.transform='none'\"><div style=\"padding:24px;background:#f8fafc;\"><img src=\"https://lh3.googleusercontent.com/aida-public/AB6AXuDQcvF9g6Ov8q4ubEYrqzuBBrOblytkQxzAzejJ6eYfKUHTvc7lBB13wDSBopYFQZFsvqiv0S6B4qmc2txIZcrsLTY7PWg0VPnZIrrZB5IHbBjxXXjRSCOhdLF-OmX-38UVk5XnriTPYZG6DcLzFOS2QhNyVw-G7GRySk3Au6UVeL3hd1d3oibSsvJCbVzB83gEhuwPNkuUhpuFvNm4NcngZZlojKNUeVpxCo0AQmfxFxCH8HwavCFOh5nzDctoIIinxx96lM_HEt0\" alt=\"MacBook Air M3\" style=\"width:100%;aspect-ratio:1/1;object-fit:contain;transition:transform 0.5s;\" onmouseover=\"this.style.transform='scale(1.08)'\" onmouseout=\"this.style.transform='none'\" /></div><div style=\"padding:20px;\"><h4 style=\"font-family:Inter,sans-serif;font-size:16px;font-weight:700;color:#1a2a3a;margin:0 0 4px;\">MacBook Air M3</h4><p style=\"font-family:Inter,sans-serif;font-size:12px;color:#94a3b8;margin:0 0 16px;\">Midnight, 13-inch, 16GB</p><div style=\"display:flex;align-items:center;justify-content:space-between;\"><div><p style=\"font-family:Inter,sans-serif;font-size:10px;font-weight:700;color:#94a3b8;text-transform:uppercase;margin:0 0 2px;\">Starting from</p><p style=\"font-family:Inter,sans-serif;font-size:22px;font-weight:900;color:#1a2a3a;margin:0;\">€32.50<span style=\"font-size:12px;font-weight:400;color:#94a3b8;\">/mo</span></p></div><button style=\"background:#f1f5f9;border:none;padding:10px;border-radius:10px;cursor:pointer;transition:background 0.2s;\" onmouseover=\"this.style.background='#f58224'\" onmouseout=\"this.style.background='#f1f5f9'\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" fill=\"#1a2a3a\" viewBox=\"0 0 24 24\"><path d=\"M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96C5 15.1 5.9 16 7 16h12v-2H7.42c-.13 0-.25-.11-.25-.25z\"/></svg></button></div></div></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "p3-col",
+          "elType": "column",
+          "settings": { "_column_size": 25, "column_width_tablet": "50", "column_width_mobile": "100" },
+          "elements": [
+            {
+              "id": "p3",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div style=\"background:#fff;border-radius:20px;overflow:hidden;border:1px solid #e2e8f0;box-shadow:0 2px 8px rgba(0,0,0,0.04);transition:all 0.3s;\" onmouseover=\"this.style.boxShadow='0 20px 50px rgba(0,0,0,0.12)';this.style.transform='translateY(-4px)'\" onmouseout=\"this.style.boxShadow='0 2px 8px rgba(0,0,0,0.04)';this.style.transform='none'\"><div style=\"padding:24px;background:#f8fafc;\"><img src=\"https://lh3.googleusercontent.com/aida-public/AB6AXuC9j2O-csrNZWkyHC2CfPLNEDJSKWVx-E7zkvnbqso1WRO8DppqyEH0Oa9oXNBS6cSMy__QXpGgau1GmpICEAKjJulfXSSEanJEAF9GMfba6Ji6UpbGfIrx2hVVeZUNYqi59I_ENoCJLRzrxHtmw38MNzacKqMHzvmPQydNWZlOAvNI71-zTFJ6gw5-P5IyZN6HPlLRbiGJ9RKqq-a3yK3VmeRV9ydxKQyZAlrMzfXx-XucJf3TNp6cnx_aKUgQfziTOGYpaIks8TQ\" alt=\"Apple Watch Ultra 2\" style=\"width:100%;aspect-ratio:1/1;object-fit:contain;transition:transform 0.5s;\" onmouseover=\"this.style.transform='scale(1.08)'\" onmouseout=\"this.style.transform='none'\" /></div><div style=\"padding:20px;\"><h4 style=\"font-family:Inter,sans-serif;font-size:16px;font-weight:700;color:#1a2a3a;margin:0 0 4px;\">Apple Watch Ultra 2</h4><p style=\"font-family:Inter,sans-serif;font-size:12px;color:#94a3b8;margin:0 0 16px;\">Titanium, Alpine Loop</p><div style=\"display:flex;align-items:center;justify-content:space-between;\"><div><p style=\"font-family:Inter,sans-serif;font-size:10px;font-weight:700;color:#94a3b8;text-transform:uppercase;margin:0 0 2px;\">Starting from</p><p style=\"font-family:Inter,sans-serif;font-size:22px;font-weight:900;color:#1a2a3a;margin:0;\">€18.20<span style=\"font-size:12px;font-weight:400;color:#94a3b8;\">/mo</span></p></div><button style=\"background:#f1f5f9;border:none;padding:10px;border-radius:10px;cursor:pointer;transition:background 0.2s;\" onmouseover=\"this.style.background='#f58224'\" onmouseout=\"this.style.background='#f1f5f9'\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" fill=\"#1a2a3a\" viewBox=\"0 0 24 24\"><path d=\"M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96C5 15.1 5.9 16 7 16h12v-2H7.42c-.13 0-.25-.11-.25-.25z\"/></svg></button></div></div></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "p4-col",
+          "elType": "column",
+          "settings": { "_column_size": 25, "column_width_tablet": "50", "column_width_mobile": "100" },
+          "elements": [
+            {
+              "id": "p4",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div style=\"background:#fff;border-radius:20px;overflow:hidden;border:1px solid #e2e8f0;box-shadow:0 2px 8px rgba(0,0,0,0.04);transition:all 0.3s;\" onmouseover=\"this.style.boxShadow='0 20px 50px rgba(0,0,0,0.12)';this.style.transform='translateY(-4px)'\" onmouseout=\"this.style.boxShadow='0 2px 8px rgba(0,0,0,0.04)';this.style.transform='none'\"><div style=\"padding:24px;background:#f8fafc;\"><img src=\"https://lh3.googleusercontent.com/aida-public/AB6AXuChUuNMvqR8_xajnrMzdSry9kFQIafbzMkohI1Itv5Cv1y7Zx-1C0XPBr7YRUlNLEptRhVozpeRkfJmxP7gU7FSk6xLyK2moAzoJxMyXkukF7rtAlBGZfp0-8Ige5GEtYYEBoJYt1J2Ubtx-u-32kaJnjl9-b8iMGdin1FpDNOQtM3TOfUIdEl0oKHMkSfu0qP03PbF8dH2D6TI1VfeiYvCZBcLR1OL45BZI_93drxy3OsUMMPEIrWflGrFnecFORm96-5fHbrQJzM\" alt=\"iPad Pro M4\" style=\"width:100%;aspect-ratio:1/1;object-fit:contain;transition:transform 0.5s;\" onmouseover=\"this.style.transform='scale(1.08)'\" onmouseout=\"this.style.transform='none'\" /></div><div style=\"padding:20px;\"><h4 style=\"font-family:Inter,sans-serif;font-size:16px;font-weight:700;color:#1a2a3a;margin:0 0 4px;\">iPad Pro M4</h4><p style=\"font-family:Inter,sans-serif;font-size:12px;color:#94a3b8;margin:0 0 16px;\">Space Black, 11-inch</p><div style=\"display:flex;align-items:center;justify-content:space-between;\"><div><p style=\"font-family:Inter,sans-serif;font-size:10px;font-weight:700;color:#94a3b8;text-transform:uppercase;margin:0 0 2px;\">Starting from</p><p style=\"font-family:Inter,sans-serif;font-size:22px;font-weight:900;color:#1a2a3a;margin:0;\">€28.10<span style=\"font-size:12px;font-weight:400;color:#94a3b8;\">/mo</span></p></div><button style=\"background:#f1f5f9;border:none;padding:10px;border-radius:10px;cursor:pointer;transition:background 0.2s;\" onmouseover=\"this.style.background='#f58224'\" onmouseout=\"this.style.background='#f1f5f9'\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" fill=\"#1a2a3a\" viewBox=\"0 0 24 24\"><path d=\"M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96C5 15.1 5.9 16 7 16h12v-2H7.42c-.13 0-.25-.11-.25-.25z\"/></svg></button></div></div></div>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "social-proof-section",
+      "elType": "section",
+      "settings": {
+        "background_color": "#1a2a3a",
+        "padding": { "unit": "px", "top": "96", "right": "80", "bottom": "96", "left": "80", "isLinked": false },
+        "padding_tablet": { "unit": "px", "top": "64", "right": "40", "bottom": "64", "left": "40", "isLinked": false },
+        "padding_mobile": { "unit": "px", "top": "48", "right": "20", "bottom": "48", "left": "20", "isLinked": false },
+        "layout": "full_width",
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "social-left-col",
+          "elType": "column",
+          "settings": { "_column_size": 50, "column_width_tablet": "100", "column_width_mobile": "100", "vertical_align": "middle" },
+          "elements": [
+            {
+              "id": "social-content",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div><h2 style=\"font-family:Inter,sans-serif;font-size:42px;font-weight:900;color:#fff;margin:0 0 20px;line-height:1.15;\">Thousands of employees already excited.</h2><p style=\"font-family:Inter,sans-serif;font-size:17px;color:#94a3b8;margin:0 0 36px;line-height:1.7;\">Don't just take our word for it. Join the growing community of professionals upgrading their careers through MYPAYTECH.</p><div style=\"display:flex;align-items:center;gap:16px;\"><div style=\"display:flex;\"><img src=\"https://lh3.googleusercontent.com/aida-public/AB6AXuC7nfLqgYkITg1hYwhvleF0n0FJKyQAVI1Gf-QuowVYORo2RMw7MS59Q5ou5xOFgmWzmja5b_UQ30z1RiVnOBz_kbKZglWXa-JRZsCmOG2fnv0K4eiBkti-FpOcz3q6Fp9YGj3KBeVGHenQv-A_L0dYMq8R5SJEM1oMh5EwfUEMIfG8MaSP4RpyTBNZ_oUzljJ_O47tKuQxuWr8d68P_oAt3Xbm6yx1RA1_imtIa6T-tw6rCGMJCodYRwTn3vdeH8UzD8K3TMgIqRc\" style=\"width:48px;height:48px;border-radius:9999px;border:2.5px solid #1a2a3a;object-fit:cover;margin-right:-12px;\" /><img src=\"https://lh3.googleusercontent.com/aida-public/AB6AXuAIiqqpAg4zHRA1JYM9A8nWqi9f9niqVYxJiVd3WiaIqIbnWl6daozFAUFdMd2TwpeE1O4qpuRxrng1ve2Z8y3aSDbxgvnijp7vh_lS8bGTCfS2ptU9Z8hB7e6DNGfHuU8hpHAfMXLcKtO67yLhiNP99R-U4ZZjqIwkHI6Zu_4YavBMSo-j5MN2AP2HO-J8VHXJWUdrBDL83YDIpyhvLPt9PVoAKiGpcGEdae3J2rTXmxKk6sDQr1Ra_gh6d9Z5EMuHSjw5BntMWdo\" style=\"width:48px;height:48px;border-radius:9999px;border:2.5px solid #1a2a3a;object-fit:cover;margin-right:-12px;\" /><img src=\"https://lh3.googleusercontent.com/aida-public/AB6AXuAOIcXQ3jfFSl7vlZkAh5MujcME0HiXVHzqZis3u4KIFqgoS-R5CUYn8JPfzXYM-mFPBZF3UulTUFXhO7oyo9Dz5FoKzGH6BhRD6IwJZCHifBihiLlOx64clD7j8SdeY8Y4IVX9ELnoHYJsFwgYxseh7z7Ry26eieiAFJdAI3OOc1RNvbFF92NqlLUVwBxDg2gkAp6-IujXXHvSVD4RDMyTo-mrPgGOau-4UdXumZYfNPiqaLwEFXEtBJ5aW-_gOu3X2z7QuyaFY6g\" style=\"width:48px;height:48px;border-radius:9999px;border:2.5px solid #1a2a3a;object-fit:cover;margin-right:-12px;\" /><div style=\"width:48px;height:48px;border-radius:9999px;background:#f58224;border:2.5px solid #1a2a3a;display:flex;align-items:center;justify-content:center;font-family:Inter,sans-serif;font-size:11px;font-weight:900;color:#fff;\">+45k</div></div><div><div style=\"color:#f58224;font-size:16px;margin-bottom:4px;\">★★★★★</div><span style=\"font-family:Inter,sans-serif;font-size:13px;color:#94a3b8;font-weight:500;\">4.9/5 from 2,000+ reviews</span></div></div></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "social-right-col",
+          "elType": "column",
+          "settings": { "_column_size": 50, "column_width_tablet": "100", "column_width_mobile": "100", "vertical_align": "middle" },
+          "elements": [
+            {
+              "id": "social-quote",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div style=\"background:rgba(255,255,255,0.06);backdrop-filter:blur(8px);padding:40px;border-radius:24px;border:1px solid rgba(255,255,255,0.1);\"><svg width=\"48\" height=\"48\" fill=\"#f58224\" viewBox=\"0 0 24 24\" style=\"margin-bottom:20px;\"><path d=\"M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z\"/></svg><p style=\"font-family:Inter,sans-serif;font-size:20px;font-style:italic;color:#f1f5f9;line-height:1.7;margin:0 0 28px;\">&ldquo;I saved over €400 on my new MacBook Pro. The process was completely seamless, and it was delivered within 3 days. My company handled everything with one click!&rdquo;</p><div style=\"display:flex;align-items:center;gap:16px;\"><div style=\"width:48px;height:48px;border-radius:9999px;background:rgba(245,130,36,0.2);display:flex;align-items:center;justify-content:center;font-family:Inter,sans-serif;font-size:18px;font-weight:900;color:#f58224;\">S</div><div><p style=\"font-family:Inter,sans-serif;font-size:15px;font-weight:700;color:#fff;margin:0;\">Sarah Jenkins</p><p style=\"font-family:Inter,sans-serif;font-size:12px;color:#94a3b8;margin:0;\">Senior Designer at TechCorp</p></div></div></div>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "cta-section",
+      "elType": "section",
+      "settings": {
+        "background_color": "#f8f7f5",
+        "padding": { "unit": "px", "top": "96", "right": "80", "bottom": "96", "left": "80", "isLinked": false },
+        "padding_tablet": { "unit": "px", "top": "64", "right": "40", "bottom": "64", "left": "40", "isLinked": false },
+        "padding_mobile": { "unit": "px", "top": "48", "right": "20", "bottom": "48", "left": "20", "isLinked": false },
+        "layout": "full_width"
+      },
+      "elements": [
+        {
+          "id": "cta-col",
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "id": "cta-block",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div style=\"background:linear-gradient(135deg, #f58224 0%, #ff9b4d 100%);border-radius:28px;padding:96px 64px;text-align:center;position:relative;overflow:hidden;\"><div style=\"position:absolute;top:-60px;right:-60px;width:280px;height:280px;background:rgba(255,255,255,0.12);border-radius:9999px;\"></div><div style=\"position:absolute;bottom:-40px;left:-40px;width:200px;height:200px;background:rgba(26,42,58,0.1);border-radius:9999px;\"></div><div style=\"position:relative;z-index:1;\"><h2 style=\"font-family:Inter,sans-serif;font-size:50px;font-weight:900;color:#fff;margin:0 0 20px;line-height:1.1;\">Ready to upgrade your team's tech?</h2><p style=\"font-family:Inter,sans-serif;font-size:18px;color:rgba(255,255,255,0.9);margin:0 auto 44px;max-width:540px;line-height:1.65;\">Join hundreds of forward-thinking companies already using MYPAYTECH to attract and retain the best talent.</p><div style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:16px;\"><a href=\"#\" style=\"display:inline-block;padding:18px 48px;background:#1a2a3a;color:#fff;border-radius:14px;font-family:Inter,sans-serif;font-size:17px;font-weight:900;text-decoration:none;transition:transform 0.2s;\" onmouseover=\"this.style.transform='scale(1.05)'\" onmouseout=\"this.style.transform='none'\">Book a Demo</a><a href=\"#\" style=\"display:inline-block;padding:18px 48px;background:#fff;color:#f58224;border-radius:14px;font-family:Inter,sans-serif;font-size:17px;font-weight:900;text-decoration:none;transition:transform 0.2s;\" onmouseover=\"this.style.transform='scale(1.05)'\" onmouseout=\"this.style.transform='none'\">Download Brochure</a></div></div></div>"
+              }
+            }
+          ]
+        }
+      ]
+    }
+
+  ],
+  "page_settings": {
+    "background_color": "#f8f7f5",
+    "hide_title": "yes",
+    "custom_css": "* { box-sizing: border-box; } body { font-family: 'Inter', sans-serif; } @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');"
+  }
+}
